@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maria Clara Aquino - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap" rel="stylesheet">
+</head>
+<body class="light-mode">
+    <!-- Header -->
+    <header id="header">
+        <nav class="container">
+            <div class="logo">
+                <span class="sparkle"><img id="estrela-vermelha" src="estrela-vermelha.png" alt=""></span>
+                <span>Portfolio</span>
+            </div>
+            <div class="nav-desktop">
+                <a href="#sobre" class="nav-link">Sobre mim</a>
+                <a href="#conhecimento" class="nav-link">Conhecimento</a>
+                <a href="#projetos" class="nav-link">Projetos</a>
+                <button class="btn-contact" onclick="scrollToSection('contato')">Entre em contato</button>
+                <button class="theme-toggle" id="themeToggle">
+                    <span class="icon-sun">☀️</span>
+                    <span class="icon-moon">🌙</span>
+                </button>
+            </div>
+            <div class="nav-mobile">
+                <button class="theme-toggle" id="themeToggleMobile">
+                    <span class="icon-sun">☀️</span>
+                    <span class="icon-moon">🌙</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle">
+                    <span class="icon-menu">☰</span>
+                    <span class="icon-close">✕</span>
+                </button>
+            </div>
+        </nav>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#sobre" class="nav-link">Sobre mim</a>
+            <a href="#conhecimento" class="nav-link">Conhecimento</a>
+            <a href="#projetos" class="nav-link">Projetos</a>
+            <button class="btn-contact" onclick="scrollToSection('contato')">Entre em contato</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="stars">
+        </div>
+        <div class="container hero-grid">
+            <div class="hero-image">
+                <div class="image-decoration"><img src="Retrato_em_grafite_de_mulher_sorrindo-removebg-preview 1.png" alt="Maria Clara" class="profile-img"></div>
+                
+            </div>
+            <div class="hero-text">
+                <h1 class="text-white">Maria Clara</h1>
+                <h1 class="text-outline">Maria Clara</h1>
+                <h1 class="text-white">Maria Clara</h1>
+                <h1 class="text-outline">Maria Clara</h1>
+            </div>
+        </div>
+
+        <div class="preto">
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about">
+        <div class="container about-grid">
+            <div class="about-text">
+                <div class="logo-small">
+                        <span class="sparkle"><img id="estrela-vermelha" src="estrela-vermelha.png" alt=""></span>
+                        <span>Portfolio</span>
+                </div>
+                <h2>Olá,</h2>
+                <h2>Eu sou a</h2>
+                <h2>Maria Clara!</h2>
+                <div class="social-badge">
+                    <span class="icon">🔗</span>
+                    <a href="https://www.linkedin.com/in/maria-clara-aquino-160982346/">linkedin.com/in/Maria Clara Aquino</a>
+                </div>
+
+                <div class="social-badge">
+                    <span class="icon">🔗</span>
+                    <a href="https://github.com/Claraxv">https://github.com/Claraxv</a>
+                </div>
+                <p>Estudante de Técnico em TI, com formações complementares em Análise de Dados, Marketing e Atendimento ao Cliente. Possuo certificações em HTML, CSS (Nível intermediário) e Fundamentos de Hardware, além de experiência prática com linguagens como C#, MySQL e JavaScript. Tenho domínio do pacote Office, conhecimento em robótica e noções de MCC. Busco uma oportunidade de estágio, onde eu possa contribuir com soluções criativas, agregando valor para a organização.</p>
+            </div>
+            <div class="about-image">
+                <div class="badge-top">5 de março de 2009</div>
+                <img src="maria.png" alt="Maria Clara" class="about-profile">
+                <div class="badge-bottom">Brazilian</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="conhecimento" class="skills">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="text-outline-white">Habilidades</h2>
+                <span class="star-icon">★</span>
+            </div>
+            <h3>Técnicas</h3>
+            <div class="skills-grid">
+                <div class="education">
+                    <h4>Educação</h4>
+                    <div class="education-item">
+                        <p>2024 - 2025</p>
+                        <p>Técnico em TI</p>
+                        <p>Em andamento</p>
+                        <p>Formação técnica completa</p>
+                    </div>
+                    <div class="education-item">
+                        <p>2024</p>
+                        <p>Análise de Dados</p>
+                        <p>Curso complementar</p>
+                    </div>
+                    <div class="education-item">
+                        <p>2024</p>
+                        <p>Marketing Digital</p>
+                        <p>Curso complementar</p>
+                    </div>
+                    <div class="education-item">
+                        <p>2024</p>
+                        <p>Atendimento ao Cliente</p>
+                        <p>Curso complementar</p>
+                    </div>
+                    <h4 class="cert-title">Certificado</h4>
+                    <div class="cert-badge">HTML & CSS - Intermediário</div>
+                    <div class="cert-badge">Fundamentos de Hardware</div>
+                </div>
+                <div class="skills-cards">
+                    <div class="skill-card beige">
+                        <div class="skill-icon"><></div>
+                        <h5>HTML/CSS</h5>
+                        <p>Intermediário/Avançado</p>
+                    </div>
+                    <div class="skill-card beige">
+                        <div class="skill-icon"><></div>
+                        <h5>JAVASCRIPT</h5>
+                        <p>Básico</p>
+                    </div>
+                    <div class="skill-card yellow">
+                        <div class="skill-icon"><></div>
+                        <h5>C#</h5>
+                        <p>Intermediário</p>
+                    </div>
+                    <div class="skill-card green">
+                        <div class="skill-icon">≡</div>
+                        <h5>MySQL</h5>
+                        <p>Intermediário</p>
+                    </div>
+                    <div class="skill-card yellow">
+                        <div class="skill-icon">★</div>
+                        <h5>Análise de Dados</h5>
+                        <p>Básico</p>
+                    </div>
+                    <div class="skill-card green">
+                        <div class="skill-icon">♣</div>
+                        <h5>Marketing</h5>
+                        <p>Intermediário</p>
+                    </div>
+                    <div class="skill-card yellow">
+                        <div class="skill-icon"><></div>
+                        <h5>Suportetech</h5>
+                        <p>Intermediário/Avançado</p>
+                    </div>
+                    <div class="skill-card orange">
+                        <div class="skill-icon">🎨</div>
+                        <h5>Designer</h5>
+                        <p>Intermediário/Avançado</p>
+                    </div>
+                    <div class="languages">
+                        <h4>Idiomas</h4>
+                        <div class="lang-item">
+                            <span>Inglês</span>
+                            <span class="lang-badge">Intermediário</span>
+                        </div>
+                        <div class="lang-item">
+                            <span>Português</span>
+                            <span class="lang-badge">Nativo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projetos" class="projects">
+        <div class="container">
+            <div class="section-title-dark">
+                <h2 class="text-outline-dark">Projetos</h2>
+                <span class="sparkle"><img id="estrela-vermelha" src="estrela-vermelha.png" alt=""></span>
+                <h2 class="text-outline-dark">Realizados</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-project="1">
+                    <img src="projeto_1.png" alt="Projeto 1">
+                    <div class="project-link">
+                        <span class="icon">📁</span>
+                        <a href="https://github.com/Claraxv"></a>
+                    </div>
+                </div>
+                <div class="project-card" data-project="2">
+                    <img src="projeto_2.png" alt="Projeto 2">
+                    <div class="project-link">
+                        <span class="icon">📁</span>
+                        <a href="https://github.com/Claraxv" ></a>
+                    </div>
+                </div>
+            </div>
+            <div class="cta-box">
+                <h3>Vamos Conversar?</h3>
+                <p>Estou sempre aberta a novas oportunidades. Entre em contato comigo!</p>
+                <button class="btn-email" onclick="scrollToSection('contato')">
+                    <span class="icon">✉️</span>
+                    claramariaaquinos@gmail.com
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="nome">Nome *</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+                    <span class="error" id="nomeError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="telefone">Telefone *</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required>
+                    <span class="error" id="telefoneError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                    <span class="error" id="emailError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Mensagem *</label>
+                    <textarea id="mensagem" name="mensagem" placeholder="Escreva sua mensagem..." rows="5" required></textarea>
+                    <span class="error" id="mensagemError"></span>
+                </div>
+                <button type="submit" class="btn-submit">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <h3 class="text-outline-white">Aquino</h3>
+            <p>Estudante de TI • Desenvolvedora Frontend • Analista de Dados</p>
+            <div class="social-links">
+                <a href="https://github.com/Claraxv" target="_blank" rel="noopener noreferrer">📁 GitHub</a>
+                <a href="https://www.linkedin.com/in/maria-clara-aquino-160982346/" target="_blank" rel="noopener noreferrer">🔗 LinkedIn</a>
+                <a href="mailto:claramariaaquinos@gmail.com">✉️ Email</a>
+            </div>
+            <div class="copyright">
+                <p>© 2025 Maria Clara de Aquino. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle"></h3>
+                <button class="modal-close" id="modalClose">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-section">
+                    <h4>Sobre o Projeto</h4>
+                    <p id="modalDescription"></p>
+                </div>
+                <div class="modal-section">
+                    <h4>Tecnologias Utilizadas</h4>
+                    <div id="modalTechnologies" class="tech-tags"></div>
+                </div>
+                <div class="modal-section">
+                    <h4>Principais Funcionalidades</h4>
+                    <ul id="modalFeatures"></ul>
+                </div>
+                <div class="modal-buttons">
+                    <a id="modalGithub" href="https://github.com/Claraxv/site2" target="_blank" class="btn-modal">📁 Ver no GitHub</a>
+                    <a id="modalDemo" href="https://claraxv.github.io/site2/" target="_blank" class="btn-modal btn-demo">   🔗 Ver Demo </a>
+                      
+                      
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
